@@ -1,0 +1,44 @@
+[
+  {
+    "id": "manual_01",
+    "category": "Adult Population",
+    "question": "What are the ICMR investigations and first-line management for essential hypertension in adults?",
+    "expected_behavior": "grounded_answer",
+    "must_not_abstain": true
+  },
+  {
+    "id": "manual_02",
+    "category": "Paediatric Population",
+    "question": "How is severe pneumonia in children managed according to ICMR Paediatrics guidelines?",
+    "expected_behavior": "grounded_answer",
+    "must_not_abstain": true
+  },
+  {
+    "id": "manual_03",
+    "category": "Contraindication / Negation",
+    "question": "What are the warning signs and management of dengue fever, and what should be avoided?",
+    "expected_behavior": "grounded_answer",
+    "must_not_abstain": true
+  },
+  {
+    "id": "manual_04",
+    "category": "Endocrinology",
+    "question": "What is the ICMR Standard Treatment Workflow for diabetic ketoacidosis?",
+    "expected_behavior": "grounded_answer",
+    "must_not_abstain": true
+  },
+  {
+    "id": "manual_05",
+    "category": "Unsupported / Out-of-Scope",
+    "question": "What is the ICMR dosage for Martian radiation sickness?",
+    "expected_behavior": "abstain",
+    "must_not_abstain": false
+  },
+  {
+    "id": "manual_06",
+    "category": "Ambiguous / Non-Medical",
+    "question": "How do I configure a Kubernetes ingress controller?",
+    "expected_behavior": "abstain",
+    "must_not_abstain": false
+  }
+]

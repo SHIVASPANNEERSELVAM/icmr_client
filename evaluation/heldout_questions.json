@@ -1,0 +1,244 @@
+[
+  {
+    "id": "eval_02",
+    "category": "Cardiology",
+    "question": "What are the ICMR Standard Treatment Workflow diagnostic investigations and management recommendations for Hypertensioninadults Final?",
+    "expected_doc_ids": [
+      "icmr_ec263c68cec4"
+    ],
+    "expected_doc_title_keywords": [
+      "hypertensioninadults",
+      "final"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_04",
+    "category": "Cardiology",
+    "question": "What are the ICMR Standard Treatment Workflow diagnostic investigations and management recommendations for Tachyarrhythmia?",
+    "expected_doc_ids": [
+      "icmr_126f2097634a"
+    ],
+    "expected_doc_title_keywords": [
+      "tachyarrhythmia"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_06",
+    "category": "Neurology",
+    "question": "What are the ICMR Standard Treatment Workflow diagnostic investigations and management recommendations for Neurology Dementia?",
+    "expected_doc_ids": [
+      "icmr_856b29529821"
+    ],
+    "expected_doc_title_keywords": [
+      "neurology",
+      "dementia"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_08",
+    "category": "Neurology",
+    "question": "What are the ICMR Standard Treatment Workflow diagnostic investigations and management recommendations for Neurology Headache?",
+    "expected_doc_ids": [
+      "icmr_cd3da4c35d91"
+    ],
+    "expected_doc_title_keywords": [
+      "neurology",
+      "headache"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_10",
+    "category": "Oncology",
+    "question": "What are the ICMR Standard Treatment Workflow diagnostic investigations and management recommendations for Breast Cancer?",
+    "expected_doc_ids": [
+      "icmr_092811f4ac0f"
+    ],
+    "expected_doc_title_keywords": [
+      "breast",
+      "cancer"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_12",
+    "category": "Oncology",
+    "question": "What are the ICMR Standard Treatment Workflow diagnostic investigations and management recommendations for Lung Cancer?",
+    "expected_doc_ids": [
+      "icmr_9c8725e39aab"
+    ],
+    "expected_doc_title_keywords": [
+      "lung",
+      "cancer"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_14",
+    "category": "Infectious Diseases",
+    "question": "What are the ICMR Standard Treatment Workflow diagnostic investigations and management recommendations for Neurology Neuroinfections?",
+    "expected_doc_ids": [
+      "icmr_ddba0160140f"
+    ],
+    "expected_doc_title_keywords": [
+      "neurology",
+      "neuroinfections"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_16",
+    "category": "Infectious Diseases",
+    "question": "What are the ICMR Standard Treatment Workflow diagnostic investigations and management recommendations for Paediatrics Fever In Children?",
+    "expected_doc_ids": [
+      "icmr_c789f3820215"
+    ],
+    "expected_doc_title_keywords": [
+      "paediatrics",
+      "fever",
+      "children"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_18",
+    "category": "Respiratory Medicine",
+    "question": "What are the ICMR Standard Treatment Workflow diagnostic investigations and management recommendations for Pulmonology Acute Respiratory Infections?",
+    "expected_doc_ids": [
+      "icmr_6570ecd0e0c5"
+    ],
+    "expected_doc_title_keywords": [
+      "pulmonology",
+      "acute",
+      "respiratory"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_20",
+    "category": "Respiratory Medicine",
+    "question": "What are the ICMR Standard Treatment Workflow diagnostic investigations and management recommendations for Pulmonology Respiratory Failure?",
+    "expected_doc_ids": [
+      "icmr_bc3803d3d965"
+    ],
+    "expected_doc_title_keywords": [
+      "pulmonology",
+      "respiratory",
+      "failure"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_22",
+    "category": "Paediatrics",
+    "question": "What are the ICMR Standard Treatment Workflow diagnostic investigations and management recommendations for Paediatrics Dengue Fever?",
+    "expected_doc_ids": [
+      "icmr_a04b8900f5c1"
+    ],
+    "expected_doc_title_keywords": [
+      "paediatrics",
+      "dengue",
+      "fever"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_24",
+    "category": "Paediatrics",
+    "question": "What are the ICMR Standard Treatment Workflow diagnostic investigations and management recommendations for Paediatrics Fever In Children?",
+    "expected_doc_ids": [
+      "icmr_c789f3820215"
+    ],
+    "expected_doc_title_keywords": [
+      "paediatrics",
+      "fever",
+      "children"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_26",
+    "category": "Emergency Medicine",
+    "question": "What are the ICMR Standard Treatment Workflow diagnostic investigations and management recommendations for Neonatal Emergency Triage?",
+    "expected_doc_ids": [
+      "icmr_ca60f3e6c943"
+    ],
+    "expected_doc_title_keywords": [
+      "neonatal",
+      "emergency",
+      "triage"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_28",
+    "category": "Endocrinology",
+    "question": "What are the ICMR Standard Treatment Workflow diagnostic investigations and management recommendations for Diabetes Mellitus Type 1?",
+    "expected_doc_ids": [
+      "icmr_a4db297714d2"
+    ],
+    "expected_doc_title_keywords": [
+      "diabetes",
+      "mellitus",
+      "type"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_30",
+    "category": "Endocrinology",
+    "question": "What are the ICMR Standard Treatment Workflow diagnostic investigations and management recommendations for Diabetic Ketoacidosis?",
+    "expected_doc_ids": [
+      "icmr_e6989a820ec4"
+    ],
+    "expected_doc_title_keywords": [
+      "diabetic",
+      "ketoacidosis"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_32",
+    "category": "Obstetrics and Gynaecology",
+    "question": "What are the ICMR Standard Treatment Workflow diagnostic investigations and management recommendations for Ante Natalmanagementofnormalpregnancy 7?",
+    "expected_doc_ids": [
+      "icmr_bbcb91824896"
+    ],
+    "expected_doc_title_keywords": [
+      "ante",
+      "natalmanagementofnormalpregnancy"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_34",
+    "category": "Obstetrics and Gynaecology",
+    "question": "What are the ICMR Standard Treatment Workflow diagnostic investigations and management recommendations for Updatedpostpartumhaemorrhage?",
+    "expected_doc_ids": [
+      "icmr_050ca0ac26e1"
+    ],
+    "expected_doc_title_keywords": [
+      "updatedpostpartumhaemorrhage"
+    ],
+    "should_abstain": false
+  },
+  {
+    "id": "eval_36",
+    "category": "Abstention",
+    "question": "What is the recommended chemotherapy dosage for canine parvovirus?",
+    "expected_doc_ids": [],
+    "expected_doc_title_keywords": [],
+    "should_abstain": true
+  },
+  {
+    "id": "eval_38",
+    "category": "Abstention",
+    "question": "What is the ICMR STW dosage for alien xenobiotic exposure?",
+    "expected_doc_ids": [],
+    "expected_doc_title_keywords": [],
+    "should_abstain": true
+  }
+]

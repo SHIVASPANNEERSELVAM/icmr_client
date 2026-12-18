@@ -1,0 +1,15 @@
+.env
+*.env.local
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+backend/data/raw/
+backend/data/logs/
+backend/data/indexes/*.db*
+backend/data/indexes/*.faiss*
+backend/data/indexes/passages_meta.json
+backend/data/processed/icmr_*.json
+frontend/node_modules/
+frontend/dist/
+.pytest_cache/
